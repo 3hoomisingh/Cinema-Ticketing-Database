@@ -1,6 +1,5 @@
 # Cinema Project- Movie Ticketing System
-
-Group 18, Databases & Big Data
+Databases & Big Data
 
 **Our project structure:**
 
