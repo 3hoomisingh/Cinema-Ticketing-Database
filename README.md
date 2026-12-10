@@ -1,12 +1,10 @@
 # Cinema Project- Movie Ticketing System
 
-Group 18 Select us, Databases & Big Data
+Group 18, Databases & Big Data
 
 **Our project structure:**
 
 - `ER_diagram` ER model and assumptions
-- `cinema_final_test_credentials`  Login details of Admins & Clients
-- `Presentation draft`
 
 **SQL**
 
@@ -39,7 +37,7 @@ Run the files in this order
 1. Open TablePlus and connect to the local MySQL server, (host `127.0.0.1`, port `3306`, user `root`)
 2. Open schema.sql, copy in editor and run everything
 3. Clear the editor and do the same with data.sql, ignore the Where clause warning and run it. ( the statement means to update every screening
-4. Clear the editor, and run the first rigger from triggers.sql. clean the editor and run the second one.
+4. Clear the editor, and run the first trigger from triggers.sql. clean the editor and run the second one.
 5. Refresh, now the database cinema_project should show 10 tables.
 
 ## 2. How to run the Python application
@@ -48,7 +46,7 @@ You need: python 3 or dev tool that supports python (we used VScode)
 
 Import all the python SRC files and save them.(admin.py, client.py, database.py, main.py)
 
-1. To connect to the MySQL database, open the `database.py` file. They are set to host localhost, port 3306, user root, password `password`, database cinema_project. Change the password line to your password
+1. To connect to the MySQL database, open the `database.py` file. They are set to host localhost, port 3306, user root, password `Replace with your MYSQL Password`, database cinema_project. Change the password line to your password
 2. Now run the `main.py` file.
 3. The start screen appears
 
@@ -66,9 +64,10 @@ Import all the python SRC files and save them.(admin.py, client.py, database.py,
    | Client | massimiliano.garafano@gmail.com | Cinema!GlQgcH2Erld6Ov5r7 |
    | Client | ginevra.totino@gmail.com | Cinema!XzD4T8TbF6X5xSZX7 |
    | Administrator | allegra.peluso@gmail.com | Cinema!CNmhrGhriIjYuHy57 |
+All name, emails and passwords are fictional data. 
 
    The password is visible while typing, so that it can be pasted. And 3 wrong attempts will close the program and takes it back the start screen
-5. App will open the Client or Admin menu basing on the login credentials
+6. App will open the Client or Admin menu basing on the login credentials
 
 **CLIENT MENU**
 
@@ -89,7 +88,7 @@ Import all the python SRC files and save them.(admin.py, client.py, database.py,
 
 Log out will bring you back to the start screen, where another user can login. Otherwise choose 2 on the start screen to close the program.
 
-## 6. Assumptions made during database design
+## 3. Assumptions made during database design
 
 - **Roles** - Client and Admin are types of Users and share their UserID as primary and Foreign key.
 - **Login** - Every email is different/unique, and the password column stores a hash password, never the normal text
@@ -101,7 +100,7 @@ Log out will bring you back to the start screen, where another user can login. O
 - **One client everywhere** - Ticket, payment and PaymentTicket also store the client's ID with foreign keys, so the payment and tickets will always belong to the same client.
 - **Stored Amount** - The ticket price and total amount are stored as soon as the purchase is made, so the past purchases do not change if the prices are changed later.
 
-## 7. How the booking transaction is implemented and tested
+## 4. How the booking transaction is implemented and tested
 
 ### Implementation
 
